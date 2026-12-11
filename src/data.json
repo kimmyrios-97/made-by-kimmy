@@ -1,0 +1,239 @@
+{
+  "en": {
+    "nav": [
+      "Work",
+      "Journal",
+      "Lab",
+      "About",
+      "Contact"
+    ],
+    "hero": "Curious by nature. Strategic by choice.",
+    "intro": "I connect content, search, brand and data to make complex ideas clear and measurable.",
+    "work": "Selected work",
+    "journal": "The Kimmy Edit",
+    "jdesc": "Notes on marketing, creativity, search and technology.",
+    "lab": "The Lab",
+    "ldesc": "A space for future experiments in SEO and AI. No experiments published yet.",
+    "about": "About me",
+    "adesc": "I am Kimmy Ríos, a marketing professional with a legal background and experience in B2B SaaS, sportswear and social impact.",
+    "contact": "Let’s connect.",
+    "projects": [
+      [
+        "PayFit",
+        "Website & brand evolution",
+        "Brand.",
+        "Website copywriting and Spanish-market messaging for payroll, HR and AI-enabled services.",
+        "https://payfit.com/es/"
+      ],
+      [
+        "Imppetu → Runara",
+        "SEO from the ground up",
+        "0 → 1",
+        "Built SEO foundations through content, on-page optimisation and monitoring during a brand transition. The first three months recorded 7,280 reported impressions and 43 clicks; no sales were recorded.",
+        "https://runararun.com/"
+      ],
+      [
+        "Bizcochos Solidarios",
+        "Community with purpose",
+        "Purpose.",
+        "Community management and email communication supporting cake distribution in Barcelona since October 2021.",
+        "https://www.instagram.com/bcn_bizcochos_solidarios/"
+      ]
+    ],
+    "post": "Why visibility is not the same as growth",
+    "body": "Search visibility is a starting point, not a business outcome. A useful SEO strategy connects search intent, relevant content and a clear next step. Measuring impressions alongside clicks and conversions helps identify where the customer journey needs attention. When visibility grows without sales, the next question is not simply how to attract more traffic, but how to attract the right audience and help them act.",
+    "making": "The making of Kimmy.",
+    "philosophy": "Different disciplines. One curious mind.",
+    "makingIntro": "A collection of experiences, ideas and disciplines that shape the way I approach marketing.",
+    "disciplines": [
+      [
+        "The analytical foundation.",
+        "LAW & CRITICAL THINKING",
+        "Understanding complexity, questioning assumptions and communicating with clarity."
+      ],
+      [
+        "The human connection.",
+        "BIZCOCHOS SOLIDARIOS",
+        "Building communities through meaningful communication and social impact."
+      ],
+      [
+        "The strategic evolution.",
+        "PAYFIT · B2B SAAS & HR TECH",
+        "Connecting content, organic acquisition, brand strategy and business performance."
+      ],
+      [
+        "The entrepreneurial mindset.",
+        "IMPPETU / RUNARA",
+        "Building digital strategies from scratch, experimenting and turning insights into action."
+      ],
+      [
+        "The art of desirability.",
+        "INSIDE LVMH CERTIFICATE",
+        "Exploring creativity, luxury branding and customer experience."
+      ],
+      [
+        "The independent perspective.",
+        "MADE BY KIMMY",
+        "A personal space where strategy, creativity, technology and curiosity come together."
+      ]
+    ]
+  },
+  "es": {
+    "nav": [
+      "Proyectos",
+      "Blog",
+      "Laboratorio",
+      "Sobre mí",
+      "Contacto"
+    ],
+    "hero": "Curiosa por naturaleza. Estratégica por elección.",
+    "intro": "Conecto contenidos, búsqueda, marca y datos para transformar ideas complejas en resultados medibles.",
+    "work": "Proyectos seleccionados",
+    "journal": "The Kimmy Edit",
+    "jdesc": "Notas sobre marketing, creatividad, búsqueda y tecnología.",
+    "lab": "The Lab",
+    "ldesc": "Un espacio para futuros experimentos de SEO e IA. Todavía sin experimentos publicados.",
+    "about": "Sobre mí",
+    "adesc": "Soy Kimmy Ríos, profesional del marketing con formación jurídica y experiencia en B2B SaaS, ropa deportiva e impacto social.",
+    "contact": "Conectemos.",
+    "projects": [
+      [
+        "PayFit",
+        "Web y evolución de marca",
+        "Marca.",
+        "Redacción web y comunicación para el mercado español de nóminas, RRHH y servicios con IA.",
+        "https://payfit.com/es/"
+      ],
+      [
+        "Imppetu → Runara",
+        "SEO desde los cimientos",
+        "0 → 1",
+        "Construcción de bases SEO mediante contenidos, optimización on-page y seguimiento del cambio de marca. El informe de tres meses recoge 7.280 impresiones y 43 clics, sin ventas.",
+        "https://runararun.com/"
+      ],
+      [
+        "Bizcochos Solidarios",
+        "Comunidad con propósito",
+        "Propósito.",
+        "Gestión de comunidad y correo para apoyar el reparto de bizcochos en Barcelona desde octubre de 2021.",
+        "https://www.instagram.com/bcn_bizcochos_solidarios/"
+      ]
+    ],
+    "post": "Por qué la visibilidad no equivale al crecimiento",
+    "body": "La visibilidad orgánica es un punto de partida, no un resultado comercial. Una estrategia SEO conecta la intención de búsqueda, el contenido relevante y un siguiente paso claro. Medir impresiones, clics y conversiones ayuda a detectar oportunidades. Si aumenta la visibilidad pero no las ventas, conviene analizar cómo atraer a la audiencia adecuada y facilitar su decisión.",
+    "making": "La esencia de Kimmy.",
+    "philosophy": "Distintas disciplinas. Una mente curiosa.",
+    "makingIntro": "Experiencias, ideas y disciplinas que dan forma a mi manera de entender el marketing.",
+    "disciplines": [
+      [
+        "La base analítica.",
+        "DERECHO Y PENSAMIENTO CRÍTICO",
+        "Comprender la complejidad, cuestionar supuestos y comunicar con claridad."
+      ],
+      [
+        "La conexión humana.",
+        "BIZCOCHOS SOLIDARIOS",
+        "Construir comunidades mediante la comunicación y el impacto social."
+      ],
+      [
+        "La evolución estratégica.",
+        "PAYFIT · B2B SAAS Y HR TECH",
+        "Conectar contenidos, adquisición orgánica, estrategia de marca y resultados de negocio."
+      ],
+      [
+        "La mentalidad emprendedora.",
+        "IMPPETU / RUNARA",
+        "Construir estrategias digitales desde cero, experimentar y convertir aprendizajes en acciones."
+      ],
+      [
+        "El arte de generar deseo.",
+        "CERTIFICADO INSIDE LVMH",
+        "Explorar la creatividad, las marcas de lujo y la experiencia del cliente."
+      ],
+      [
+        "La perspectiva independiente.",
+        "MADE BY KIMMY",
+        "Un espacio personal donde convergen estrategia, creatividad, tecnología y curiosidad."
+      ]
+    ]
+  },
+  "ca": {
+    "nav": [
+      "Projectes",
+      "Blog",
+      "Laboratori",
+      "Sobre mi",
+      "Contacte"
+    ],
+    "hero": "Curiosa per naturalesa. Estratègica per elecció.",
+    "intro": "Connecto continguts, cerca, marca i dades per transformar idees complexes en resultats mesurables.",
+    "work": "Projectes seleccionats",
+    "journal": "The Kimmy Edit",
+    "jdesc": "Notes sobre màrqueting, creativitat, cerca i tecnologia.",
+    "lab": "The Lab",
+    "ldesc": "Un espai per a futurs experiments de SEO i IA. Encara no hi ha experiments publicats.",
+    "about": "Sobre mi",
+    "adesc": "Soc Kimmy Ríos, professional del màrqueting amb formació jurídica i experiència en B2B SaaS, roba esportiva i impacte social.",
+    "contact": "Connectem.",
+    "projects": [
+      [
+        "PayFit",
+        "Web i evolució de marca",
+        "Marca.",
+        "Redacció web i comunicació per al mercat espanyol de nòmines, recursos humans i serveis amb IA.",
+        "https://payfit.com/es/"
+      ],
+      [
+        "Imppetu → Runara",
+        "SEO des dels fonaments",
+        "0 → 1",
+        "Bases SEO mitjançant continguts, optimització on-page i seguiment del canvi de marca. L’informe de tres mesos recull 7.280 impressions i 43 clics, sense vendes.",
+        "https://runararun.com/"
+      ],
+      [
+        "Bizcochos Solidarios",
+        "Comunitat amb propòsit",
+        "Propòsit.",
+        "Gestió de comunitat i correu per donar suport al repartiment de pastissos a Barcelona des de l’octubre de 2021.",
+        "https://www.instagram.com/bcn_bizcochos_solidarios/"
+      ]
+    ],
+    "post": "Per què la visibilitat no equival al creixement",
+    "body": "La visibilitat orgànica és un punt de partida, no un resultat comercial. Una estratègia SEO connecta la intenció de cerca, el contingut rellevant i un pas següent clar. Mesurar impressions, clics i conversions ajuda a detectar oportunitats. Si augmenta la visibilitat però no les vendes, cal analitzar com atraure el públic adequat i facilitar la seva decisió.",
+    "making": "L’essència de la Kimmy.",
+    "philosophy": "Disciplines diferents. Una ment curiosa.",
+    "makingIntro": "Experiències, idees i disciplines que donen forma a la meva manera d’entendre el màrqueting.",
+    "disciplines": [
+      [
+        "La base analítica.",
+        "DRET I PENSAMENT CRÍTIC",
+        "Comprendre la complexitat, qüestionar supòsits i comunicar amb claredat."
+      ],
+      [
+        "La connexió humana.",
+        "BIZCOCHOS SOLIDARIOS",
+        "Construir comunitats mitjançant la comunicació i l’impacte social."
+      ],
+      [
+        "L’evolució estratègica.",
+        "PAYFIT · B2B SAAS I HR TECH",
+        "Connectar continguts, adquisició orgànica, estratègia de marca i resultats de negoci."
+      ],
+      [
+        "La mentalitat emprenedora.",
+        "IMPPETU / RUNARA",
+        "Construir estratègies digitals des de zero, experimentar i convertir aprenentatges en accions."
+      ],
+      [
+        "L’art de generar desig.",
+        "CERTIFICAT INSIDE LVMH",
+        "Explorar la creativitat, les marques de luxe i l’experiència del client."
+      ],
+      [
+        "La perspectiva independent.",
+        "MADE BY KIMMY",
+        "Un espai personal on conflueixen estratègia, creativitat, tecnologia i curiositat."
+      ]
+    ]
+  }
+}
